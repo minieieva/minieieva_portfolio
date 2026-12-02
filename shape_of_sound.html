@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="keywords" content="3D artist, art portfolio, Houdini">
+  <meta name="description" content="3D Artist Mariia Minieieva. Art Portfolio.">
+  <title>minieieva</title>
+  <link rel="icon" type="image/x-icon" href="/images/favicon.png">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+  <header>
+    <div class="navbar">
+      <div class="container">
+        <!-- Mobile Navigation -->
+        <div class="mobile_nav">
+          <a href="index.html">
+            <img id="logo_id" src="images/minieieva_logo_black.png" alt="Logo" class="logo_mobile">
+          </a>
+          <img id="mobile_cta" class="mobile_menu" src="images/menu.svg" alt="Open Menu">
+        </div>
+
+
+        <!-- Desktop Navigation -->
+        <div class="desktop_nav">
+          <a href="index.html">
+            <img id="logo_id" src="images/minieieva_logo_black.png" alt="Logo" class="logo">
+          </a>
+          <img id="mobile_exit" class="mobile_menu_exit" src="images/exit.svg" alt="Close Navigation">
+          <div id="navigation" class="navigation_mobile">
+            <ul class="primary_nav">
+              <li><a id="work-link" class="items_nav" href="index.html">WORK</a></li>
+              <!-- <li><a class="items_nav" href="about.html">ABOUT</a></li> -->
+              <li><a class="items_nav" href="contact.html">CONTACT</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <div class="general_project_body">
+    <!---Content-->
+    <p class="project_title custom_underline">The Shape of Sound</p>
+    </p>
+    <div class="responsibilities">
+      <span>Responsibilities:</span>
+      <ul class="two_columns">
+        <li>Data visualization</li>
+        <li>Python scripting</li>
+        <li>Projection and hardware setup</li>
+        <li>UI/UX</li>
+        <li>Data processing in TouchDesigner</li>
+        <li>Exhibition planning and installation</li>
+        <li>Space design</li>
+      </ul>
+    </div>
+
+    <p class="project_subtitles">Overview</p>
+    <p class="project_text">What does a song look like when it means something to someone?</p>
+    <p class="project_text">The Shape of Sound turns music into a shared, room-scale experience. Visitors choose a song they love 
+        and leave a note about why they chose it. As the music plays, two projections transform its changing qualities into 
+        abstract movement and light across the walls.</p>
+    <p class="project_text">The notes remain after the songs end. A new message takes focus while earlier ones gather in a 
+        scrolling archive, creating a quiet record of the people who have passed through the room. Each visitor adds something 
+        personal; together, those contributions make the installation feel shared.</p>
+    <div class="images special_margin" style="gap: 24px;">
+      <iframe width="1120" height="630" src="https://www.youtube-nocookie.com/embed/2kUIniDCVOI?si=KdqU6sOP7ONIZn_w" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      <img src="projects/Shape of Sound/The shape of sound preview.jpg" alt="Installation preview" class="general_pic">
+    </div>
+
+    <p class="project_subtitles">Goals</p>
+    <p class="project_text">My goals for the exhibition were to:</p>
+    <ul>
+      <li><p class="project_text">Create a warm, immersive space that invites visitors to pause and stay</p>
+      </li>
+      <li><p class="project_text">Make participation accessible at different levels—from simply observing, to choosing a song, 
+            to leaving an anonymous note.</p>
+      </li>
+      <li><p class="project_text">Give music a visual presence that changes with the listening experience</p>
+      </li>
+      <li><p class="project_text">Let visitors encounter one another through the songs and messages they leave behind</p>
+      </li>
+    </ul>
+
+    <p class="project_subtitles">Technical Implementation</p>
+    <p class="project_subtitles_lv2">From song to projection</p>
+    <p class="project_text">The visuals are created in TouchDesigner and respond to music playing through Spotify on a computer. 
+        I chose Spotify as a familiar way for visitors to select and play a song. TouchDesigner analyzes the playback signal, 
+        generates visuals from its changes, and sends the audio to the room's speakers.</p>
+    <p class="project_text">Because the visuals respond to the computer's audio output, they are driven by the music itself 
+        rather than by the sound picked up from the room. This helps them remain legible even when visitors are talking. 
+        A second computer receives data over Wi-Fi so both projections can respond together in real time.</p>
+    <div class="images special_margin">
+      <figure>
+        <img src="projects/Shape of Sound/Spotify integration.png" alt="Spotify integration" class="general_pic">
+        <figcaption>Spotify integration</figcaption>
+      </figure>
+    </div>
+
+    <p class="project_subtitles_lv2">Leaving a note</p>
+    <p class="project_text">The note-sharing interface is written in Python. When a visitor submits a message about their song, 
+        it joins the collection on screen. The most recent note appears prominently, with earlier notes moving through a 
+        smaller archive below.</p>
+    <p class="project_text">I kept the interface visually quiet so it would be easy to use without competing with the projections. 
+        The understated presentation also gives personal messages room to feel intimate: visitors can leave a thought without 
+        having to announce it to the whole gallery.</p>
+    <div class="images">
+      <figure>
+        <img src="projects/Shape of Sound/Leave a note screen.png" alt="Leaving a note screen" class="general_pic">
+        <figcaption>Leaving a note screen</figcaption>
+      </figure>
+    </div>
+    <p class="project_subtitles">Testing</p>
+    <p class="project_text">I tried the visual system with different music, observing how its forms changed with the sound and 
+        how the projections felt in the room. Test videos show the range of responses and helped me refine the experience.</p>
+    <div class="images special_margin" style="gap: 24px;">
+      <figure>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/hme_gZkUEUw?si=Vm5KS88jscW8o9db" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <figcaption>Flume - Never be Like You</figcaption>
+      </figure>
+      <figure>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/6BoYbs7Flx0?si=Wz-EewSwZcbzigl2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <figcaption>Capital Cities - Safe and Sound</figcaption>
+      </figure>
+    </div>
+        <div class="images special_margin">
+      <figure>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/gJX22a8-dI8?si=hsx8yQbky15WFJFg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <figcaption>Tame Impala - Loser (side by side comparison)</figcaption>
+      </figure>
+    </div>
+
+    <p class="project_subtitles">Projection and space setup</p>
+    <p class="project_text">The installation is designed around the whole room. Two walls carry the projections, visible as soon 
+        as visitors enter. The interaction point sits near the entrance, so visitors can first take in the atmosphere, 
+        then choose a song and leave a note.</p>
+    <p class="project_text">A couch in the corner offers a place to settle in and listen. The projections extend up toward the 
+        ceiling, drawing the eye upward and making the room itself part of the image. Speakers are placed out of sight overhead, 
+        allowing sound to fill the space without making the equipment the focus.</p>
+    <div class="images special_margin">
+      <img src="projects/Shape of Sound/counch_and_computer1.png" alt="Photo of the couch and computer" class="general_pic">
+      <img src="projects/Shape of Sound/projecor and visual.jpeg" alt="Photo of a projector and part of the visualization" class="general_pic">
+    </div>
+
+    <p class="project_subtitles">Challenges and learning outcomes</p>
+    <p class="project_text">Two computers were needed in the gallery to run the installation in real time. I treated their 
+        presence as part of the visitor journey: the setup supports both choosing a song and reading or leaving a note, 
+        bringing the technology into the experience rather than leaving it as background equipment.</p>
+    <p class="project_text">I also had to think carefully about how a small room could feel welcoming with several people inside. 
+        The projections add light and movement, while the couch and open standing areas let visitors experience the work at 
+        their own pace. They can take part, watch from across the room, or sit and look up at the walls.</p>
+    <p class="project_text">Feedback from a critique with 11 classmates was especially meaningful: several said they had never 
+        felt so comfortable in that small space with a group of people. It affirmed that the installation was working as more 
+        than a visual display—it was creating an atmosphere where people could relax, participate, and share something personal.</p>
+    </p>
+  <!---Footer-->
+
+  <div class="bottom_contact">
+    <div class="icons_footer">
+      <a href="mailto:mariia.minieieva@gmail.com">
+        <img id="email" src="images/email_icon.svg" alt="" class="icon_footer">
+      </a>
+      <a href="https://www.linkedin.com/in/minieieva/">
+        <img id="linkedin" src="images/linkedin_icon.svg" alt="" class="icon_footer">
+      </a>
+    </div>
+    <footer>
+      <p>Crafted by Mariia Minieieva</p>
+    </footer>
+  </div>
+
+  <!-- Removing splash animation when clicking on WORK -->
+  <script>
+    document.getElementById('work-link').addEventListener('click', function (event) {
+      event.preventDefault();
+      sessionStorage.setItem('skipAnimation', 'true');
+      window.location.href = 'index.html';
+    });
+  </script>
+
+</body>
+
+</html>
